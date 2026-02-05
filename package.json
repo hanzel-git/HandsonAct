@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "sdiwah-api-activity",
+=======
+  "name": "sadiwahazel-api-activity",
+>>>>>>> e63ea484b1ea5a6e363a6832031bc63777d66eaa
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
@@ -15,8 +19,14 @@
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.2.3",
+<<<<<<< HEAD
     "express": "^5.2.1",
     "mongoose": "^9.1.6",
+=======
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+>>>>>>> e63ea484b1ea5a6e363a6832031bc63777d66eaa
     "nodemon": "^3.1.11"
   }
 }
